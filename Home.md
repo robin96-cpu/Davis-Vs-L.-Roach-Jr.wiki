@@ -1,4 +1,6 @@
-Davis Vs L. Roach Jr |🥊- Gervonta Davis Eyes Only Mega Fights After Roach Who’s Next?
+
+![🥊Gervonta Davis  vs   L  Roach Jr Full Fight Live](https://github.com/user-attachments/assets/cb7b41b4-6dbb-4b5d-96fc-4d45863fa89e)
+![](https://cdn2.allevents.in/thumbs/thumb67bccbee1e72c.jpg)Davis Vs L. Roach Jr |🥊- Gervonta Davis Eyes Only Mega Fights After Roach Who’s Next?
 "Stay updated with the latest boxing news, fight breakdowns, match results, and exclusive updates from the world of boxing! 🥊 Subscribe for daily fight analysis, rumors, and all things boxing! #BoxingNews #FightUpdates #Boxing"
 Gervonta "Tank" Davis is set to defend his WBA lightweight title against Lamont "The Reaper" Roach Jr. on March 1, 2025, at the Barclays Center in Brooklyn, New York. This highly anticipated bout features Davis (30-0, 28 KOs), a top-10 pound-for-pound fighter, against Roach Jr. (25-1-1, 10 KOs), the reigning WBA super featherweight champion moving up in weight for this challenge. Both fighters are coming off impressive victories in 2024, with Davis securing an eighth-round knockout over Frank Martin and Roach Jr. achieving an eighth-round TKO against Feargal McCrory. As the fight approaches, fans eagerly await this clash between two accomplished boxers aiming to solidify their legacies in the sport.
 
